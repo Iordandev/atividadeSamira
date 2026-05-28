@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Minhas Tarefas - Versão 1.1.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-top">
+            <div class="header-title">
+                <h1>✅ Minhas Tarefas</h1>
+                <p>Organize seu dia com simplicidade</p>
+            </div>
+            <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Alternar modo escuro/claro">
+                <span class="toggle-icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="tasks-container">
+            <div class="tasks-title">
+                <h2>📋 Tarefas do dia</h2>
+            </div>
+
+            <div class="filter-section">
+                <label for="filter-status" class="filter-label">Filtrar por status:</label>
+                <select id="filter-status" class="filter-select">
+                    <option value="todas">Todas</option>
+                    <option value="pendentes">Pendentes</option>
+                    <option value="concluidas">Concluídas</option>
+                </select>
+            </div>
+
+            <div class="add-task-section">
+                <div class="input-wrapper">
+                    <input type="text" id="task-input" class="task-input" placeholder="Digite uma nova tarefa..." autocomplete="off">
+                    <div class="spinner" id="spinner"></div>
+                </div>
+                <button id="add-task-btn" class="add-task-btn">➕ Adicionar</button>
+            </div>
+
+            <div class="error-message" id="error-message"></div>
+
+            <ul class="task-list" id="task-list"></ul>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 - Lista de Tarefas | Versão 1.1.0</p>
+        <p style="font-size: 0.7rem; margin-top: 0.25rem;">Feito com 💜 seguindo boas práticas de semântica e acessibilidade</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
